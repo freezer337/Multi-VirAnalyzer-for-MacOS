@@ -1,0 +1,6 @@
+waitadd
+wait 1500
+setsample 1500000
+wait 300
+capture 4 0
+wait 6000

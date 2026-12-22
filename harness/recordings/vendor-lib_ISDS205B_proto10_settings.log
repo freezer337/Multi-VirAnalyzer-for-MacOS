@@ -1,0 +1,234 @@
+   0.002 devsim listening on /tmp/devsim.sock
+   0.512 === InitDll
+   0.628 OUT ep01 len=10: ff ff ff ff ff 11 22 33 44 55
+   0.628   -> queue ctrl len=10: ff ff ff ff ff 11 22 33 44 55
+   0.629 IN  ep81 max=1024 -> 10: ff ff ff ff ff 11 22 33 44 55
+   0.630 OUT ep01 len=5: 67 c6 69 73 51
+   0.631   -> queue ctrl len=5: 48 ce 34 a8 96
+   0.631 IN  ep81 max=1024 -> 5: 48 ce 34 a8 96
+   0.631 OUT ep01 len=10: 67 c6 69 73 51 48 ce 34 a8 96
+   0.632   -> queue ctrl len=254: 0a 69 6e 73 74 72 75 73 74 61 72 00 00 00 00 00 00 49 53 44 53 32 30 35 42 00 00 00 00 00 00 00 00 07 01 0d 00 00 2d c6 00 00 5b 8d 00 00 b7 1b 00 01 6e 36 00 02 dc 6c 00 05 b8 d8 00 0b 71 b0 ..(254)
+   0.632 IN  ep81 max=1024 -> 254: 0a 69 6e 73 74 72 75 73 74 61 72 00 00 00 00 00 00 49 53 44 53 32 30 35 42 00 00 00 00 00 00 00 ..(254)
+   0.636 OUT ep01 len=1: aa
+   0.636   -> queue ctrl len=1: aa
+   0.636 IN  ep81 max=1024 -> 1: aa
+   0.837 OUT ep01 len=8: 02 ff 12 00 00 00 00 00
+   0.837   -> queue ctrl len=4: 02 ff 12 01
+   0.838 IN  ep81 max=1024 -> 4: 02 ff 12 01
+   0.840 OUT ep01 len=8: 02 01 01 00 00 00 00 00
+   0.841   -> queue ctrl len=4: 02 01 01 01
+   0.841 IN  ep81 max=1024 -> 4: 02 01 01 01
+   0.842 OUT ep01 len=8: 02 02 01 00 00 00 00 00
+   0.843   -> queue ctrl len=4: 02 02 01 01
+   0.843 IN  ep81 max=1024 -> 4: 02 02 01 01
+   0.845 OUT ep01 len=11: 02 ff 08 00 00 00 04 02 dc 6c 00
+   0.845   -> queue ctrl len=4: 02 ff 08 01
+   0.845 IN  ep81 max=1024 -> 4: 02 ff 08 01
+   0.846 OUT ep01 len=9: 02 01 06 00 00 00 02 03 e8
+   0.846   -> queue ctrl len=4: 02 01 06 01
+   0.846 IN  ep81 max=1024 -> 4: 02 01 06 01
+   0.847 OUT ep01 len=9: 02 02 06 00 00 00 02 03 e8
+   0.847   -> queue ctrl len=4: 02 02 06 01
+   0.847 IN  ep81 max=1024 -> 4: 02 02 06 01
+   0.848 OUT ep01 len=9: 02 01 04 00 00 00 02 03 e8
+   0.848   -> queue ctrl len=4: 02 01 04 01
+   0.848 IN  ep81 max=1024 -> 4: 02 01 04 01
+   0.849 OUT ep01 len=9: 02 02 04 00 00 00 02 03 e8
+   0.849   -> queue ctrl len=4: 02 02 04 01
+   0.849 IN  ep81 max=1024 -> 4: 02 02 04 01
+   0.849 OUT ep01 len=8: 02 01 19 00 00 00 00 00
+   0.849   -> queue ctrl len=4: 02 01 19 01
+   0.850 IN  ep81 max=1024 -> 4: 02 01 19 01
+   0.850 OUT ep01 len=8: 02 02 19 00 00 00 00 00
+   0.850   -> queue ctrl len=4: 02 02 19 01
+   0.850 IN  ep81 max=1024 -> 4: 02 02 19 01
+   0.851 OUT ep01 len=8: 02 ff 11 00 00 00 00 00
+   0.851   -> queue ctrl len=4: 02 ff 11 01
+   0.851 IN  ep81 max=1024 -> 4: 02 ff 11 01
+   0.852 OUT ep01 len=8: 02 ff 18 00 00 00 01 00
+   0.852   -> queue ctrl len=4: 02 ff 18 01
+   0.852 IN  ep81 max=1024 -> 4: 02 ff 18 01
+   0.853 OUT ep01 len=8: 02 ff 14 00 00 00 02 00
+   0.853   -> queue ctrl len=4: 02 ff 14 01
+   0.853 IN  ep81 max=1024 -> 4: 02 ff 14 01
+   0.853 OUT ep01 len=11: 02 ff 13 00 00 00 00 00 80 00 00
+   0.853   -> queue ctrl len=4: 02 ff 13 01
+   0.853 IN  ep81 max=1024 -> 4: 02 ff 13 01
+   1.155 === added=1
+   1.534 OUT ep01 len=8: 00 00 fe 00 00 00 02 00
+   1.534   -> queue ctrl len=8: 00 00 fe 00 00 00 02 00
+   1.535 IN  ep81 max=1024 -> 8: 00 00 fe 00 00 00 02 00
+   2.362 === API setsample 48000000
+   2.364 ===   -> 48000000
+   2.365 OUT ep01 len=11: 02 ff 08 00 00 00 04 02 dc 6c 00
+   2.366 === API setsample 11718
+   2.366   -> queue ctrl len=4: 02 ff 08 01
+   2.367 ===   -> 11718
+   2.367 IN  ep81 max=1024 -> 4: 02 ff 08 01
+   2.368 === API range 0 -100 100
+   2.369 OUT ep01 len=11: 02 ff 08 00 00 00 04 00 00 2d c6
+   2.370   -> queue ctrl len=4: 02 ff 08 01
+   2.370 ===   -> 1
+   2.370 IN  ep81 max=1024 -> 4: 02 ff 08 01
+   2.370 === API range 0 -1000 1000
+   2.371 OUT ep01 len=9: 02 01 06 00 00 00 02 00 64
+   2.371   -> queue ctrl len=4: 02 01 06 01
+   2.371 ===   -> 1
+   2.372 IN  ep81 max=1024 -> 4: 02 01 06 01
+   2.372 === API range 0 -20000 20000
+   2.373 OUT ep01 len=9: 02 01 04 00 00 00 02 03 e8
+   2.373 ===   -> 1
+   2.373   -> queue ctrl len=4: 02 01 04 01
+   2.374 === API range 1 -500 500
+   2.374 IN  ep81 max=1024 -> 4: 02 01 04 01
+   2.375 ===   -> 1
+   2.376 OUT ep01 len=11: 02 ff 13 00 00 00 00 00 7e 00 0a
+   2.376   -> queue ctrl len=4: 02 ff 13 01
+   2.376 === API acdc 0 1
+   2.377 IN  ep81 max=1024 -> 4: 02 ff 13 01
+   2.379 OUT ep01 len=9: 02 01 06 00 00 00 02 03 e8
+   2.379 === API acdc 1 0
+   2.379   -> queue ctrl len=4: 02 01 06 01
+   2.379 IN  ep81 max=1024 -> 4: 02 01 06 01
+   2.379 === API trigmode 1
+   2.380 OUT ep01 len=9: 02 01 04 00 00 00 02 03 e8
+   2.380   -> queue ctrl len=4: 02 01 04 01
+   2.381 === API trigmode 2
+   2.381 IN  ep81 max=1024 -> 4: 02 01 04 01
+   2.381 === API trigmode 0
+   2.382 OUT ep01 len=11: 02 ff 13 00 00 00 00 00 80 00 0a
+   2.382   -> queue ctrl len=4: 02 ff 13 01
+   2.382 === API trigstyle 2
+   2.382 IN  ep81 max=1024 -> 4: 02 ff 13 01
+   2.382 === API trigstyle 4
+   2.383 OUT ep01 len=9: 02 01 06 00 00 00 02 03 e8
+   2.383   -> queue ctrl len=4: 02 01 06 01
+   2.383 === API trigstyle 1
+   2.383 IN  ep81 max=1024 -> 4: 02 01 06 01
+   2.384 === API trigsource 4
+   2.384 OUT ep01 len=9: 02 01 04 00 00 00 02 00 64
+   2.384   -> queue ctrl len=4: 02 01 04 01
+   2.384 IN  ep81 max=1024 -> 4: 02 01 04 01
+   2.385 === API trigsource 2
+   2.385 OUT ep01 len=11: 02 ff 13 00 00 00 00 00 80 00 14
+   2.386   -> queue ctrl len=4: 02 ff 13 01
+   2.386 === API triglevel 500
+   2.386 IN  ep81 max=1024 -> 4: 02 ff 13 01
+   2.386 === API triglevel -1200
+   2.387 OUT ep01 len=9: 02 02 06 00 00 00 02 00 64
+   2.387   -> queue ctrl len=4: 02 02 06 01
+   2.387 === API sense 0.5
+   2.387 IN  ep81 max=1024 -> 4: 02 02 06 01
+   2.388 OUT ep01 len=9: 02 02 04 00 00 00 02 00 c8
+   2.388   -> queue ctrl len=4: 02 02 04 01
+   2.388 IN  ep81 max=1024 -> 4: 02 02 04 01
+   2.388 OUT ep01 len=8: 02 01 19 00 00 00 01 00
+   2.388   -> queue ctrl len=4: 02 01 19 01
+   2.388 IN  ep81 max=1024 -> 4: 02 01 19 01
+   2.389 OUT ep01 len=8: 02 02 19 00 00 00 00 00
+   2.389   -> queue ctrl len=4: 02 02 19 01
+   2.389 IN  ep81 max=1024 -> 4: 02 02 19 01
+   2.389 OUT ep01 len=8: 02 ff 11 00 00 00 01 00
+   2.389   -> queue ctrl len=4: 02 ff 11 01
+   2.390 IN  ep81 max=1024 -> 4: 02 ff 11 01
+   2.390 === API pretrig 30
+   2.390 OUT ep01 len=8: 02 ff 11 00 00 00 02 00
+   2.390   -> queue ctrl len=4: 02 ff 11 01
+   2.390 === API force
+   2.391 IN  ep81 max=1024 -> 4: 02 ff 11 01
+   2.391 === API reset
+   2.392 OUT ep01 len=8: 02 ff 11 00 00 00 00 00
+   2.392   -> queue ctrl len=4: 02 ff 11 01
+   2.392 IN  ep81 max=1024 -> 4: 02 ff 11 01
+   2.392 OUT ep01 len=8: 02 ff 18 00 00 00 02 00
+   2.392   -> queue ctrl len=4: 02 ff 18 01
+   2.392 IN  ep81 max=1024 -> 4: 02 ff 18 01
+   2.393 OUT ep01 len=8: 02 02 10 00 00 00 00 00
+   2.393   -> queue ctrl len=4: 02 02 10 01
+   2.393 IN  ep81 max=1024 -> 4: 02 02 10 01
+   2.393 OUT ep01 len=8: 02 01 10 00 00 00 00 00
+   2.393   -> queue ctrl len=4: 02 01 10 01
+   2.393 IN  ep81 max=1024 -> 4: 02 01 10 01
+   2.394 OUT ep01 len=8: 02 ff 18 00 00 00 04 00
+   2.394   -> queue ctrl len=4: 02 ff 18 01
+   2.394 IN  ep81 max=1024 -> 4: 02 ff 18 01
+   2.394 OUT ep01 len=8: 02 ff 18 00 00 00 01 00
+   2.394   -> queue ctrl len=4: 02 ff 18 01
+   2.394 IN  ep81 max=1024 -> 4: 02 ff 18 01
+   2.395 OUT ep01 len=8: 02 ff 14 00 00 00 04 00
+   2.395   -> queue ctrl len=4: 02 ff 14 01
+   2.395 IN  ep81 max=1024 -> 4: 02 ff 14 01
+   2.395 OUT ep01 len=11: 02 ff 13 00 00 00 00 00 80 01 98
+   2.395   -> queue ctrl len=4: 02 ff 13 01
+   2.395 IN  ep81 max=1024 -> 4: 02 ff 13 01
+   2.396 OUT ep01 len=8: 02 ff 14 00 00 00 04 00
+   2.396   -> queue ctrl len=4: 02 ff 14 01
+   2.396 IN  ep81 max=1024 -> 4: 02 ff 14 01
+   2.396 OUT ep01 len=11: 02 ff 13 00 00 00 00 00 80 01 98
+   2.396   -> queue ctrl len=4: 02 ff 13 01
+   2.396 IN  ep81 max=1024 -> 4: 02 ff 13 01
+   2.397 OUT ep01 len=11: 02 ff 13 00 00 01 f4 01 00 01 98
+   2.397   -> queue ctrl len=4: 02 ff 13 01
+   2.397 IN  ep81 max=1024 -> 4: 02 ff 13 01
+   2.397 OUT ep01 len=11: 02 ff 13 ff ff fb 50 ff 4f 01 97
+   2.397   -> queue ctrl len=4: 02 ff 13 01
+   2.397 IN  ep81 max=1024 -> 4: 02 ff 13 01
+   2.398 OUT ep01 len=8: 02 ff 25 00 00 00 01 00
+   2.398   -> queue ctrl len=4: 02 ff 25 01
+   2.398 IN  ep81 max=1024 -> 4: 02 ff 25 01
+   2.536 OUT ep01 len=8: 00 00 fe 00 00 00 02 00
+   2.536   -> queue ctrl len=8: 00 00 fe 00 00 00 02 00
+   2.537 IN  ep81 max=1024 -> 8: 00 00 fe 00 00 00 02 00
+   3.536 OUT ep01 len=8: 00 00 fe 00 00 00 02 00
+   3.537   -> queue ctrl len=8: 00 00 fe 00 00 00 02 00
+   3.537 IN  ep81 max=1024 -> 8: 00 00 fe 00 00 00 02 00
+   3.706 OUT ep01 len=8: 02 ff 12 00 00 00 00 00
+   3.706   -> queue ctrl len=4: 02 ff 12 01
+   3.706 IN  ep81 max=1024 -> 4: 02 ff 12 01
+   3.707 OUT ep01 len=8: 02 01 01 00 00 00 00 00
+   3.707   -> queue ctrl len=4: 02 01 01 01
+   3.708 IN  ep81 max=1024 -> 4: 02 01 01 01
+   3.709 OUT ep01 len=8: 02 02 01 00 00 00 00 00
+   3.709   -> queue ctrl len=4: 02 02 01 01
+   3.709 IN  ep81 max=1024 -> 4: 02 02 01 01
+   3.711 OUT ep01 len=11: 02 ff 08 00 00 00 04 02 dc 6c 00
+   3.711   -> queue ctrl len=4: 02 ff 08 01
+   3.711 IN  ep81 max=1024 -> 4: 02 ff 08 01
+   3.712 OUT ep01 len=9: 02 01 06 00 00 00 02 03 e8
+   3.712   -> queue ctrl len=4: 02 01 06 01
+   3.712 IN  ep81 max=1024 -> 4: 02 01 06 01
+   3.713 OUT ep01 len=9: 02 02 06 00 00 00 02 03 e8
+   3.713   -> queue ctrl len=4: 02 02 06 01
+   3.713 IN  ep81 max=1024 -> 4: 02 02 06 01
+   3.714 OUT ep01 len=9: 02 01 04 00 00 00 02 03 e8
+   3.714   -> queue ctrl len=4: 02 01 04 01
+   3.714 IN  ep81 max=1024 -> 4: 02 01 04 01
+   3.715 OUT ep01 len=9: 02 02 04 00 00 00 02 03 e8
+   3.715   -> queue ctrl len=4: 02 02 04 01
+   3.715 IN  ep81 max=1024 -> 4: 02 02 04 01
+   3.716 OUT ep01 len=8: 02 01 19 00 00 00 00 00
+   3.716   -> queue ctrl len=4: 02 01 19 01
+   3.716 IN  ep81 max=1024 -> 4: 02 01 19 01
+   3.716 OUT ep01 len=8: 02 02 19 00 00 00 00 00
+   3.716   -> queue ctrl len=4: 02 02 19 01
+   3.717 IN  ep81 max=1024 -> 4: 02 02 19 01
+   3.717 OUT ep01 len=8: 02 ff 11 00 00 00 00 00
+   3.717   -> queue ctrl len=4: 02 ff 11 01
+   3.717 IN  ep81 max=1024 -> 4: 02 ff 11 01
+   3.718 OUT ep01 len=8: 02 ff 18 00 00 00 01 00
+   3.718   -> queue ctrl len=4: 02 ff 18 01
+   3.718 IN  ep81 max=1024 -> 4: 02 ff 18 01
+   3.719 OUT ep01 len=8: 02 ff 14 00 00 00 02 00
+   3.719   -> queue ctrl len=4: 02 ff 14 01
+   3.719 IN  ep81 max=1024 -> 4: 02 ff 14 01
+   3.719 OUT ep01 len=11: 02 ff 13 00 00 00 00 00 80 00 00
+   3.720   -> queue ctrl len=4: 02 ff 13 01
+   3.720 IN  ep81 max=1024 -> 4: 02 ff 13 01
+   4.010 ===   -> 1
+   4.012 === FinishDll
+   4.013 OUT ep01 len=8: 02 02 10 00 00 00 00 00
+   4.014   -> queue ctrl len=4: 02 02 10 01
+   4.014 IN  ep81 max=1024 -> 4: 02 02 10 01
+   4.015 OUT ep01 len=8: 02 01 10 00 00 00 00 00
+   4.016   -> queue ctrl len=4: 02 01 10 01
+   4.016 IN  ep81 max=1024 -> 4: 02 01 10 01

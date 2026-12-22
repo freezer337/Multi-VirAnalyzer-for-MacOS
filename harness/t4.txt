@@ -1,0 +1,24 @@
+waitadd
+wait 1200
+setsample 48000000
+setsample 11718
+range 0 -100 100
+range 0 -1000 1000
+range 0 -20000 20000
+range 1 -500 500
+acdc 0 1
+acdc 1 0
+trigmode 1
+trigmode 2
+trigmode 0
+trigstyle 2
+trigstyle 4
+trigstyle 1
+trigsource 4
+trigsource 2
+triglevel 500
+triglevel -1200
+sense 0.5
+pretrig 30
+force
+reset

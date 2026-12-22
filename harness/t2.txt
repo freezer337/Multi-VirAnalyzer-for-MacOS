@@ -1,0 +1,13 @@
+waitadd
+wait 1500
+setsample 1500000
+range 0 -5000 5000
+range 1 -5000 5000
+wait 500
+capture 4 0
+waitdata
+read 0 6
+read 1 6
+capture 4 0
+waitdata
+read 0 6

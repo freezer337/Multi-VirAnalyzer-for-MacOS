@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+  <radialGradient id="kg" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#7a838f"/><stop offset="1" stop-color="#363d46"/></radialGradient>
+  <filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1f2933" flood-opacity="0.25"/></filter>
+</defs>
+<rect width="1200" height="900" fill="#ffffff"/>
+<text x="40" y="48" font-size="26" font-weight="700" fill="#1f2933">Front panel: 3.5″ screen, 4 knobs, 4 buttons</text>
+<text x="40" y="74" font-size="15" fill="#5f6b7a">Your own knobs and PCB buttons, wired straight to the Pi. Settings you rarely change are in MENU.</text>
+<g filter="url(#sh)"><rect x="40" y="100" width="1120" height="650" rx="26" fill="#2b3038" stroke="#1b1f24" stroke-width="2"/></g>
+<text x="360" y="130" font-size="12.5" fill="#8b95a1" text-anchor="middle">3.5″ IPS screen · 480×320</text>
+<rect x="74" y="140" width="572" height="392" rx="10" fill="#111418"/>
+<rect x="90" y="156" width="540" height="360" fill="#05080c"/>
+<rect x="90" y="156" width="540" height="30" fill="#121a23"/>
+<text x="100" y="176" font-size="14" font-weight="700" fill="#e8c547">CH1 1 V</text>
+<rect x="168" y="162" width="124" height="19" rx="4" fill="#3fd0f0"/>
+<text x="176" y="176" font-size="14" font-weight="700" fill="#05080c">CH2 1 V AUTO</text>
+<text x="318" y="176" font-size="14" fill="#e6edf3">200 µs/div</text>
+<text x="430" y="176" font-size="14" fill="#3fd0f0">T2 ↑ 0.84 V</text>
+<text x="620" y="176" font-size="14" font-weight="700" fill="#4ade80" text-anchor="end">RUN</text>
+<line x1="144" y1="186" x2="144" y2="456" stroke="#1d2630"/>
+<line x1="198" y1="186" x2="198" y2="456" stroke="#1d2630"/>
+<line x1="252" y1="186" x2="252" y2="456" stroke="#1d2630"/>
+<line x1="306" y1="186" x2="306" y2="456" stroke="#1d2630"/>
+<line x1="360" y1="186" x2="360" y2="456" stroke="#3a4756"/>
+<line x1="414" y1="186" x2="414" y2="456" stroke="#1d2630"/>
+<line x1="468" y1="186" x2="468" y2="456" stroke="#1d2630"/>
+<line x1="522" y1="186" x2="522" y2="456" stroke="#1d2630"/>
+<line x1="576" y1="186" x2="576" y2="456" stroke="#1d2630"/>
+<line x1="90" y1="219.75" x2="630" y2="219.75" stroke="#1d2630"/>
+<line x1="90" y1="253.5" x2="630" y2="253.5" stroke="#1d2630"/>
+<line x1="90" y1="287.25" x2="630" y2="287.25" stroke="#1d2630"/>
+<line x1="90" y1="321" x2="630" y2="321" stroke="#3a4756"/>
+<line x1="90" y1="354.75" x2="630" y2="354.75" stroke="#1d2630"/>
+<line x1="90" y1="388.5" x2="630" y2="388.5" stroke="#1d2630"/>
+<line x1="90" y1="422.25" x2="630" y2="422.25" stroke="#1d2630"/>
+<path d="M90,256.5 H225 V326.4 H360 V256.5 H495 V326.4 H630" fill="none" stroke="#3fd0f0" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="90" y1="422.25" x2="630" y2="422.25" stroke="#e8c547" stroke-width="1.8"/>
+<polygon points="354,186 366,186 360,194" fill="#f5a623"/>
+<rect x="604" y="285.6" width="24" height="14" rx="2" fill="#3fd0f0"/><text x="616" y="296.6" font-size="9.5" font-weight="700" fill="#05080c" text-anchor="middle">T2</text>
+<rect x="90" y="415.25" width="13" height="14" rx="2" fill="#e8c547"/><text x="96.5" y="426.25" font-size="9.5" font-weight="700" fill="#05080c" text-anchor="middle">1</text>
+<rect x="90" y="314" width="13" height="14" rx="2" fill="#3fd0f0"/><text x="96.5" y="325" font-size="9.5" font-weight="700" fill="#05080c" text-anchor="middle">2</text>
+<rect x="90" y="456" width="540" height="60" fill="#121a23"/>
+<text x="160" y="472" font-size="11" fill="#7b8794">freq</text>
+<text x="300" y="472" font-size="11" fill="#7b8794">Vpp</text>
+<text x="420" y="472" font-size="11" fill="#7b8794">max</text>
+<text x="540" y="472" font-size="11" fill="#7b8794">min</text>
+<text x="100" y="490" font-size="14" font-weight="700" fill="#e8c547">CH1</text>
+<text x="160" y="490" font-size="14" font-weight="400" fill="#e8c547">--</text>
+<text x="300" y="490" font-size="14" font-weight="400" fill="#e8c547">0.03 V</text>
+<text x="420" y="490" font-size="14" font-weight="400" fill="#e8c547">0.02 V</text>
+<text x="540" y="490" font-size="14" font-weight="400" fill="#e8c547">−0.01 V</text>
+<text x="100" y="508" font-size="14" font-weight="700" fill="#3fd0f0">CH2</text>
+<text x="160" y="508" font-size="14" font-weight="400" fill="#3fd0f0">1.000 kHz</text>
+<text x="300" y="508" font-size="14" font-weight="400" fill="#3fd0f0">2.07 V</text>
+<text x="420" y="508" font-size="14" font-weight="400" fill="#3fd0f0">1.91 V</text>
+<text x="540" y="508" font-size="14" font-weight="400" fill="#3fd0f0">−0.16 V</text>
+<circle cx="762" cy="198" r="40" fill="#15181c"/>
+<circle cx="762" cy="198" r="35" fill="#23497d"/>
+<circle cx="762" cy="196" r="30" fill="#2f5d9e"/>
+<text x="762" y="201" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">AUTO</text>
+<text x="824" y="182" font-size="14" font-weight="700" fill="#ffffff">Find my signal</text>
+<text x="824" y="202" font-size="12.5" fill="#c5cdd6">sets volts, position, trigger</text>
+<text x="824" y="219" font-size="12.5" fill="#c5cdd6">level and time/div for you</text>
+<circle cx="762" cy="294" r="40" fill="#15181c"/>
+<circle cx="762" cy="294" r="35" fill="#215a3c"/>
+<circle cx="762" cy="292" r="30" fill="#2f7a52"/>
+<text x="762" y="289" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">RUN</text>
+<text x="762" y="305" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">STOP</text>
+<text x="824" y="278" font-size="14" font-weight="700" fill="#ffffff">Run / Stop</text>
+<text x="824" y="298" font-size="12.5" fill="#c5cdd6">freeze the screen; the top bar</text>
+<text x="824" y="315" font-size="12.5" fill="#c5cdd6">shows RUN or STOP</text>
+<circle cx="762" cy="390" r="40" fill="#15181c"/>
+<circle cx="762" cy="390" r="35" fill="#7a5616"/>
+<circle cx="762" cy="388" r="30" fill="#a0721f"/>
+<text x="762" y="393" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">SINGLE</text>
+<text x="824" y="374" font-size="14" font-weight="700" fill="#ffffff">Single</text>
+<text x="824" y="394" font-size="12.5" fill="#c5cdd6">catch one event, then stop;</text>
+<text x="824" y="411" font-size="12.5" fill="#c5cdd6">press again for the next one</text>
+<circle cx="762" cy="486" r="40" fill="#15181c"/>
+<circle cx="762" cy="486" r="35" fill="#424851"/>
+<circle cx="762" cy="484" r="30" fill="#59616d"/>
+<text x="762" y="489" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">MENU</text>
+<text x="824" y="470" font-size="14" font-weight="700" fill="#ffffff">Menu</text>
+<text x="824" y="490" font-size="12.5" fill="#c5cdd6">everything else (see below);</text>
+<text x="824" y="507" font-size="12.5" fill="#c5cdd6">knobs move and choose</text>
+<circle cx="1118" cy="128" r="17" fill="#15181c"/>
+<circle cx="1118" cy="128" r="14" fill="#742a2a"/>
+<circle cx="1118" cy="127" r="11.5" fill="#b03a2e"/>
+<text x="1088" y="125" font-size="13" font-weight="700" fill="#ffffff" text-anchor="end">POWER</text>
+<text x="1088" y="141" font-size="11.5" fill="#c5cdd6" text-anchor="end">optional · off safely, on again</text>
+<text x="230" y="556" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#8b95a1" text-anchor="middle">VERTICAL</text>
+<line x1="90" y1="565" x2="370" y2="565" stroke="#4a525e" stroke-width="2" stroke-linecap="round"/>
+<text x="470" y="556" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#8b95a1" text-anchor="middle">HORIZONTAL</text>
+<line x1="410" y1="565" x2="530" y2="565" stroke="#4a525e" stroke-width="2" stroke-linecap="round"/>
+<text x="630" y="556" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#8b95a1" text-anchor="middle">TRIGGER</text>
+<line x1="570" y1="565" x2="690" y2="565" stroke="#4a525e" stroke-width="2" stroke-linecap="round"/>
+<text x="150" y="588" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">VOLTS</text>
+<circle cx="150" cy="640" r="40" fill="#15181c"/>
+<circle cx="150" cy="640" r="36" fill="url(#kg)" stroke="#59626e" stroke-width="1.5"/>
+<circle cx="150" cy="640" r="32" fill="none" stroke="#2a3038" stroke-width="3" stroke-dasharray="2 4"/>
+<circle cx="150" cy="640" r="23" fill="#4c5560"/>
+<line x1="150" y1="632" x2="150" y2="619" stroke="#ffffff" stroke-width="3" stroke-linecap="round" transform="rotate(-35 150 640)"/>
+<text x="150" y="700" font-size="12" fill="#c5cdd6" text-anchor="middle">turn: volts/div</text>
+<text x="150" y="716" font-size="12" fill="#c5cdd6" text-anchor="middle">push: CH1 ↔ CH2</text>
+<text x="310" y="588" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">POSITION</text>
+<circle cx="310" cy="640" r="40" fill="#15181c"/>
+<circle cx="310" cy="640" r="36" fill="url(#kg)" stroke="#59626e" stroke-width="1.5"/>
+<circle cx="310" cy="640" r="32" fill="none" stroke="#2a3038" stroke-width="3" stroke-dasharray="2 4"/>
+<circle cx="310" cy="640" r="23" fill="#4c5560"/>
+<line x1="310" y1="632" x2="310" y2="619" stroke="#ffffff" stroke-width="3" stroke-linecap="round" transform="rotate(20 310 640)"/>
+<text x="310" y="700" font-size="12" fill="#c5cdd6" text-anchor="middle">turn: move up/down</text>
+<text x="310" y="716" font-size="12" fill="#c5cdd6" text-anchor="middle">push: back to the middle</text>
+<text x="470" y="588" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">TIME</text>
+<circle cx="470" cy="640" r="40" fill="#15181c"/>
+<circle cx="470" cy="640" r="36" fill="url(#kg)" stroke="#59626e" stroke-width="1.5"/>
+<circle cx="470" cy="640" r="32" fill="none" stroke="#2a3038" stroke-width="3" stroke-dasharray="2 4"/>
+<circle cx="470" cy="640" r="23" fill="#4c5560"/>
+<line x1="470" y1="632" x2="470" y2="619" stroke="#ffffff" stroke-width="3" stroke-linecap="round" transform="rotate(40 470 640)"/>
+<text x="470" y="700" font-size="12" fill="#c5cdd6" text-anchor="middle">turn: time/div</text>
+<text x="470" y="716" font-size="12" fill="#c5cdd6" text-anchor="middle">hold + turn: move sideways</text>
+<text x="470" y="732" font-size="12" fill="#c5cdd6" text-anchor="middle">push: back to the middle</text>
+<text x="630" y="588" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">LEVEL</text>
+<circle cx="630" cy="640" r="40" fill="#15181c"/>
+<circle cx="630" cy="640" r="36" fill="url(#kg)" stroke="#59626e" stroke-width="1.5"/>
+<circle cx="630" cy="640" r="32" fill="none" stroke="#2a3038" stroke-width="3" stroke-dasharray="2 4"/>
+<circle cx="630" cy="640" r="23" fill="#4c5560"/>
+<line x1="630" y1="632" x2="630" y2="619" stroke="#ffffff" stroke-width="3" stroke-linecap="round" transform="rotate(-10 630 640)"/>
+<text x="630" y="700" font-size="12" fill="#c5cdd6" text-anchor="middle">turn: trigger level</text>
+<text x="630" y="716" font-size="12" fill="#c5cdd6" text-anchor="middle">push: level to 50 %</text>
+<rect x="720" y="560" width="412" height="166" rx="12" fill="#343a42" stroke="#4a525e"/>
+<text x="742" y="591" font-size="15" font-weight="700" fill="#ffffff">First time?</text>
+<circle cx="753" cy="617" r="10" fill="#2f5d9e"/><text x="753" y="622" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="772" y="622" font-size="14" fill="#e6edf3">Clip the probe to your circuit</text>
+<circle cx="753" cy="644" r="10" fill="#2f5d9e"/><text x="753" y="649" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="772" y="649" font-size="14" fill="#e6edf3">Press AUTO</text>
+<circle cx="753" cy="671" r="10" fill="#2f5d9e"/><text x="753" y="676" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="772" y="676" font-size="14" fill="#e6edf3">Turn TIME to zoom in or out</text>
+<text x="742" y="707" font-size="13.5" fill="#9fb3c8">Lost? Press AUTO again.</text>
+<rect x="40" y="772" width="1120" height="112" rx="12" fill="#f7f9fb" stroke="#e3e8ee"/>
+<text x="60" y="800" font-size="14" font-weight="700" fill="#1f2933">MENU holds the rest</text>
+<text x="60" y="823" font-size="13" fill="#3e4c59">Trigger mode (Auto/Normal), edge, source and Force · per channel: on/off, DC/AC, probe ×1/×10 · save a screenshot and CSV · power off.</text>
+<text x="60" y="845" font-size="13" fill="#3e4c59">In MENU, turn any knob to move and push it to choose. Turning VOLTS or POSITION switches that channel’s Auto off, as in the Mac app.</text>
+<text x="60" y="867" font-size="13" fill="#3e4c59"><tspan font-weight="700">New code needed: </tspan>AUTO choosing time/div. Today Auto sets volts, position and trigger level; everything else on this panel exists.</text>
+</svg>

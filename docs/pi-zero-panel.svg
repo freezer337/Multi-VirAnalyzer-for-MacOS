@@ -5,7 +5,7 @@
 </defs>
 <rect width="1200" height="900" fill="#ffffff"/>
 <text x="40" y="48" font-size="26" font-weight="700" fill="#1f2933">Front panel: 3.5″ screen, 4 knobs, 4 buttons</text>
-<text x="40" y="74" font-size="15" fill="#5f6b7a">Your own knobs and PCB buttons, wired straight to the Pi. Settings you rarely change are in MENU.</text>
+<text x="40" y="74" font-size="15" fill="#5f6b7a">Separate knobs and PCB buttons, wired straight to the Pi. Settings you rarely change are in MENU.</text>
 <g filter="url(#sh)"><rect x="40" y="100" width="1120" height="650" rx="26" fill="#2b3038" stroke="#1b1f24" stroke-width="2"/></g>
 <text x="360" y="130" font-size="12.5" fill="#8b95a1" text-anchor="middle">3.5″ IPS screen · 480×320</text>
 <rect x="74" y="140" width="572" height="392" rx="10" fill="#111418"/>

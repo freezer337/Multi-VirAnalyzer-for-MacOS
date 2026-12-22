@@ -123,7 +123,7 @@
 <text x="838" y="340" font-size="10.5" fill="#3b7ddd">17 wires</text>
 <g filter="url(#sh)"><rect x="916" y="440" width="244" height="104" rx="10" fill="#e7f0fd" stroke="#3b7ddd" stroke-width="1.5"/></g>
 <text x="932" y="463" font-size="14" font-weight="700" fill="#1f2933">Knobs and buttons</text>
-<text x="932" y="482" font-size="12" fill="#3e4c59">your 4 knobs and 5 PCB buttons,</text>
+<text x="932" y="482" font-size="12" fill="#3e4c59">4 knobs and 5 PCB buttons,</text>
 <text x="932" y="499" font-size="12" fill="#3e4c59">wired straight to the Pi’s</text>
 <text x="932" y="516" font-size="12" fill="#3e4c59">40-pin header, no extra boards</text>
 <circle cx="940" cy="532" r="6.5" fill="#52606d"/><circle cx="960" cy="532" r="6.5" fill="#52606d"/><circle cx="980" cy="532" r="6.5" fill="#52606d"/><circle cx="1000" cy="532" r="6.5" fill="#52606d"/>
@@ -163,5 +163,5 @@
 <text x="596" y="784" font-size="12.5" fill="#3e4c59" text-anchor="middle">Raspberry Pi OS Lite (64-bit)  ·  libusb-1.0  ·  udev rule for the scope  ·  screen, knob and button drivers built into Linux  ·  starts at power-on</text>
 <rect x="44" y="812" width="1112" height="50" rx="10" fill="#fffbea" stroke="#f0c36d"/>
 <text x="60" y="833" font-size="13" fill="#5c4a12"><tspan font-weight="700">First step, no screen needed: </tspan>build isdsctl on the Pi and capture 1M samples at 16 MSa/s (32 MB/s over USB).</text>
-<text x="60" y="852" font-size="13" fill="#5c4a12">If your 1 kHz signal reads 1000 Hz in every capture, the Pi’s USB keeps up. If not, the Pi app stays at 8 MSa/s and below.</text>
+<text x="60" y="852" font-size="13" fill="#5c4a12">If a 1 kHz signal reads 1000 Hz in every capture, the Pi’s USB keeps up. If not, the Pi app stays at 8 MSa/s and below.</text>
 </svg>

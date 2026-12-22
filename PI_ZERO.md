@@ -1,8 +1,7 @@
 # A handheld scope with a Raspberry Pi Zero 2 W
 
-**Yes, the Zero 2 W is a good fit**: the best of the small boards for this, with
-one thing to test before buying anything else (its USB speed at 16 MSa/s, see
-below).
+**The Zero 2 W is a good fit**: the best of the small boards for this. Test one
+thing before you buy the other parts: its USB speed at 16 MSa/s (see below).
 
 ![How the parts connect, and what runs on the Pi](docs/pi-zero-build.svg)
 
@@ -46,7 +45,7 @@ These three are the same board, and the wiring below fits each of them:
 |---|---|---|
 | [AliExpress, Funkeydo Store](https://www.aliexpress.com/item/1005006112241357.html) | "3.5inch IPS no Touch" | €12.30 plus €6.77 delivery |
 | [AliExpress, SZFYDOSH Technology Store](https://www.aliexpress.com/item/1005005815025499.html) | "No touch IPS" | €21.13 with delivery |
-| [Amazon, Hosyond](https://www.amazon.com/dp/B0CMD7Y55M) | the 3.5″ IPS one with ST7796U; it has a touch layer, which you leave unconnected | not checked: Amazon's page could not be opened |
+| [Amazon, Hosyond](https://www.amazon.com/dp/B0CMD7Y55M) | the 3.5″ IPS one with ST7796U; it has a touch layer, which you leave unconnected | see Amazon |
 
 Before you pay, check that the listing says **ST7796** (U or S after it is
 fine) and **IPS**, and that the pins are named VCC, GND, LCD_CS, LCD_RST,
@@ -60,7 +59,7 @@ list and a size drawing.
   pins as below ([clrmsc/st7796-pi](https://github.com/clrmsc/st7796-pi)).
 * **8 wires to the 40-pin header:** 5 V, ground, the backlight, and five
   signal lines (the SPI bus plus two control lines). That leaves enough pins
-  for your four knobs and five buttons, so they connect straight to the Pi,
+  for the four knobs and five buttons, so they connect straight to the Pi,
   with nothing in between.
 * **IPS,** so it stays readable from an angle. 480×320 is enough for the
   10×8 grid, both traces and the readouts.
@@ -79,8 +78,8 @@ IPS, so its colours shift more when seen from the side.
 
 Why not the others:
 
-* **HyperPixel 4.0** (my first suggestion): a lovely 60 fps screen, but it
-  takes every GPIO pin, so the knobs would need a Pico in between.
+* **HyperPixel 4.0:** a lovely 60 fps screen, but it takes every GPIO pin, so
+  the knobs would need a Pico in between.
 * **DSI screens** (like the official Raspberry Pi touch display): the Zero 2 W
   has no DSI connector.
 * **Small HDMI screens** leave every pin free and run at 60 frames a second.
@@ -299,13 +298,13 @@ or set `speed=16000000` in `config.txt`. If the picture is clean, try
 
 | Part | Notes |
 |---|---|
-| Raspberry Pi Zero 2 W | You have it. |
+| Raspberry Pi Zero 2 W | The quad-core Zero **2** W, not the older Zero W. |
 | 2×20 pin header | Solder it on, or use a solderless "hammer header". The Zero 2 **WH** comes with one fitted. |
 | 3.5″ IPS SPI screen: ST7796, 480×320, 14 pins | [Shop links above](#screen-a-35-ips-spi-screen-st7796). Not the ILI9488 kind. |
 | micro-USB OTG adapter | micro-USB plug to USB-A socket, for the scope's own cable. It goes in the port marked **USB**, not PWR IN. If the computer end of your scope cable is USB-C, get a micro-USB to USB-C OTG adapter instead. |
 | 5 V supply | The official Raspberry Pi micro-USB supply (5.1 V, 2.5 A), or a power bank with a 2.4 A port. |
 | microSD card | 16–32 GB. |
-| 4 rotary encoders and 4 PCB buttons | You have them. One more button if you want POWER. |
+| 4 rotary encoders and 4 PCB buttons | Five-pin knob modules (KY-040) and bare encoders both work. One more button if you want POWER. |
 | Female-to-female jumper wires | 35, 10–20 cm long. They are usually sold as a strip of 40. |
 | Small perfboard | For the two power strips and the buttons, with 15 pins cut from a 2.54 mm pin strip. |
 | Case | A box or front panel that holds the screen, knobs and buttons. |
@@ -361,7 +360,8 @@ echo 'SUBSYSTEM=="usb", ATTR{idVendor}=="d4a2", ATTR{idProduct}=="5661", MODE="0
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 
-Plug in the scope with your 1 kHz signal on CH2, then:
+Connect a 1 kHz square wave of about 2 V to CH2, leave CH1 open, and plug in
+the scope. Then:
 
 ```
 ./isdsctl info
@@ -379,5 +379,3 @@ peak-to-peak, and CH1 stays near 0 V.
 * `capture failed`.
 
 In that case, run the same capture with `-r 8000000`.
-
-Send me the output either way.

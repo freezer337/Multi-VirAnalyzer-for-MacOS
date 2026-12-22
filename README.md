@@ -1,9 +1,9 @@
 # Scopelet: Instrustar ISDS USB oscilloscopes on macOS
 
-Instrustar's oscilloscope software, *Multi VirAnalyzer*, is Windows-only; I
-could not find a macOS build from Instrustar. **Scopelet** is a native Mac app
-for these scopes, built from a reverse-engineered description of the USB
-protocol. It needs no Windows software and no drivers.
+Instrustar lists its oscilloscope software, *Multi VirAnalyzer*, for Windows
+only. **Scopelet** is a native Mac app for these scopes, built from a
+reverse-engineered description of the USB protocol. It needs no Windows
+software and no drivers.
 
 > Unofficial and open source. Not affiliated with or endorsed by Instrustar.
 > No Instrustar code is included.
@@ -14,7 +14,7 @@ protocol. It needs no Windows software and no drivers.
 
 * **Mac app** (Apple Silicon, macOS 13 or newer): working. Two channels, run/stop/single, auto and normal trigger, channel Auto, measurements, CSV and PNG export, and a demo mode.
 * **Protocol** ([PROTOCOL.md](PROTOCOL.md)): checked byte for byte against Instrustar's own driver library, running against a simulated scope (127 unit checks).
-* **Real hardware: tested on an ISDS205B(1.1).** Connecting, all five sample rates, all input ranges, records up to 1M samples, and stopping mid-record all work. Other models are untested. If something doesn't work, open **Window → Diagnostics**, copy the log and keep it: it shows exactly what the scope answered.
+* **Real hardware: tested on an ISDS205B(1.1).** Connecting, all five sample rates, all input ranges, records up to 1M samples, and stopping mid-record all work. Other models are untested. If something doesn't work, open **Window → Diagnostics** and copy the log: it shows exactly what the scope answered.
 
 | Model family | Expected to work | Notes |
 |---|---|---|
@@ -122,7 +122,7 @@ This runs three sets of checks:
 
 ## ESP32-S3
 
-Short answer: not as a full scope. The ESP32-S3 can act as a USB host, but
+The ESP32-S3 is too slow to run the full scope. It can act as a USB host, but
 only at full speed (12 Mbit/s, about 1 MB/s). The real ISDS205B sends a record
 while it records it, at 2 MB/s or more, and testing showed that it does not
 wait for a slow host: whatever the host doesn't read in time is lost. An
@@ -135,7 +135,7 @@ Details are in [ESP32.md](ESP32.md).
 
 A good fit: high-speed USB, Linux and libusb, so the C core builds unchanged.
 Suggested screen: a 3.5″ IPS SPI screen with the ST7796 chip (480×320, about
-$10–15). It needs only 8 header pins, so your own knobs and buttons wire
+$10–15). It needs only 8 header pins, so the knobs and buttons wire
 straight to the Pi, and the Pi's only USB port stays free for the scope. Whether
 the Pi's USB keeps up at 16 MSa/s (32 MB/s) still has to be tested;
 [PI_ZERO.md](PI_ZERO.md) has the diagram, the front panel, the wiring, the

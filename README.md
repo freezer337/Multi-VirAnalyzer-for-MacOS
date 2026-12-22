@@ -141,7 +141,12 @@ the Pi's USB keeps up at 16 MSa/s (32 MB/s) still has to be tested;
 [PI_ZERO.md](PI_ZERO.md) has the diagram, the front panel, the wiring, the
 parts list and a five-minute test.
 
+## License
+
+[MIT](LICENSE): you may use, change and share this code, as long as you keep
+the copyright notice.
+
 ## Third-party code
 
 The app bundle includes [libusb](https://libusb.info) (LGPL-2.1) as a separate
-dynamic library.
+dynamic library. It keeps its own license.
